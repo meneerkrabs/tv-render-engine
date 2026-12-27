@@ -1,0 +1,10 @@
+[package]
+name = "tv-render-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Baseline layout, text metrics and frame cache policies for immediate-mode renderers"
+license = "MIT"
+include = ["src/*.rs", "tests/*.rs", "LICENSE", "README.md"]
+
+[lib]
+path = "src/engine.rs"
